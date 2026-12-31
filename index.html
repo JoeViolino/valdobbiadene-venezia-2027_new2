@@ -795,10 +795,10 @@
       const BOOKING_ITEMS = [
         { id: "guizzette",       type: "cantina",     name: "Cantine Guizzette",            price: "€€",  dayTime: "Sab 2 gen · 13:30 (degustazione)", addr: "Valdobbiadene (TV)", phone: "" },
         { id: "scotta",          type: "agriturismo", name: "Agriturismo Famiglia Scottà",  price: "€€",  dayTime: "Sab 2 gen · 20:15 (cena)",         addr: "Strada San Pietro 38, San Pietro di Barbozza",  phone: "+390423900138" },
-        { id: "promessi-sposi",  type: "osteria",     name: "Osteria Ai Promessi Sposi",    price: "€€€", dayTime: "Dom 3 gen · 20:15 (cena)",         addr: "Calle dell'Oca 4367, Cannaregio, Venezia",      phone: "+390412412747" },
+        { id: "promessi-sposi",  type: "osteria",     name: "Osteria Ai Promessi Sposi",    price: "€€€", dayTime: "Dom 3 gen · 20:45 (cena)",         addr: "Calle dell'Oca 4367, Cannaregio, Venezia",      phone: "+390412412747" },
         { id: "basilica-sm",     type: "cultura",     name: "Basilica di San Marco",        price: "",    dayTime: "Lun 4 gen · 09:45 (ingresso)",     addr: "Piazza San Marco 328, Venezia",                 phone: "" },
         { id: "palazzo-ducale",  type: "cultura",     name: "Palazzo Ducale",               price: "",    dayTime: "Lun 4 gen · 10:50 (ingresso)",     addr: "Piazza San Marco 1, Venezia",                   phone: "" },
-        { id: "vedova",          type: "osteria",     name: "Osteria alla Vedova",          price: "€€€", dayTime: "Lun 4 gen · 20:15 (cena)",         addr: "Ramo Ca' d'Oro 3912, Cannaregio, Venezia",      phone: "+390415285324" },
+        { id: "alberto",         type: "osteria",     name: "Osteria Da Alberto",           price: "€€€", dayTime: "Lun 4 gen · 20:15 (cena)",         addr: "Calle Larga Giacinto Gallina 5401, Cannaregio, Venezia", phone: "+390415238153" },
         { id: "gatto-nero",      type: "trattoria",   name: "Trattoria al Gatto Nero",      price: "€€€", dayTime: "Mar 5 gen · 13:30 (pranzo Burano)", addr: "Via Giudecca 88, Burano, Venezia",             phone: "+39041730120" }
       ];
       const BOOKABLE_IDS = BOOKING_ITEMS.map((x) => x.id);
@@ -999,17 +999,17 @@
         "promessi-sposi": {
           id: "promessi-sposi", type: "osteria", name: "Osteria Ai Promessi Sposi",
           zone: "Cannaregio", addr: "Calle dell'Oca 4367, Cannaregio, Venezia",
-          phone: "+390412412747", dayTime: "Dom 3 gen · 20:15 (cena)", bookable: true, price: "€€€",
+          phone: "+390412412747", dayTime: "Dom 3 gen · 20:45 (cena)", bookable: true, price: "€€€",
           short: "Osteria veneziana di quartiere calda e autentica vicino a Campo Santi Apostoli.",
           spec: "Polpette calde della casa, baccalà mantecato, bigoli in salsa.",
           alt: { title: "Osteria Da Alberto", text: "Calle Giacinto Gallina 5401 (~5 min a piedi).", map: "Osteria Da Alberto Venezia" }
         },
-        "vedova": {
-          id: "vedova", type: "osteria", name: "Osteria alla Vedova",
-          zone: "Cannaregio", addr: "Ramo Ca' d'Oro 3912, Cannaregio, Venezia",
-          phone: "+390415285324", dayTime: "Lun 4 gen · 20:15 (cena)", bookable: true, price: "€€€",
-          short: "Storica osteria veneziana dal 1891 celebre per la cucina tradizionale.",
-          spec: "Fegato alla veneziana, bigoli in salsa, polpette di carne.",
+        "alberto": {
+          id: "alberto", type: "osteria", name: "Osteria Da Alberto",
+          zone: "Cannaregio", addr: "Calle Larga Giacinto Gallina 5401, Cannaregio, Venezia",
+          phone: "+390415238153", dayTime: "Lun 4 gen · 20:15 (cena)", bookable: true, price: "€€€",
+          short: "Osteria veneziana di tradizione con travi a vista, banco cicchetti e cucina lagunare.",
+          spec: "Sarde in saor, baccalà mantecato e alla vicentina, spaghetti alle seppie nere, fegato alla veneziana.",
           alt: { title: "Osteria Anice Stellato", text: "Fondamenta della Sensa 3272, ambiente tranquillo sul canale.", map: "Osteria Anice Stellato Venezia" }
         },
         "gatto-nero": {
@@ -1218,8 +1218,8 @@
         { id: "s3_6", day: "dom3", time: "14:00–15:30", type: "passeggiata", title: "Fondamenta della Misericordia & Sacca", addr: "Cannaregio, Venezia", short: "Ponti bassi, ormeggi di lavoro e scorci sulla laguna nord." },
         { id: "s3_7", day: "dom3", time: "15:30–17:00", type: "cultura", title: "Ghetto Ebraico", addr: "Campo di Ghetto Nuovo, Venezia", history: HISTORIES.ghetto },
         { id: "s3_8", day: "dom3", time: "17:00–18:15", type: "cultura", title: "Madonna dell'Orto & Campo dei Mori", addr: "Cannaregio, Venezia", history: HISTORIES.madonna_orto },
-        { id: "s3_9", day: "dom3", time: "18:15–20:00", type: "passeggiata", title: "Ponte Chiodo & passeggiata Cannaregio", addr: "Cannaregio, Venezia", short: "L'unico ponte senza parapetti del centro storico e Strada Nova." },
-        { id: "s3_10", day: "dom3", time: "20:15–21:45", type: "osteria", venueId: "promessi-sposi" },
+        { id: "s3_9", day: "dom3", time: "18:15–20:30", type: "passeggiata", title: "Ponte Chiodo & passeggiata Cannaregio", addr: "Cannaregio, Venezia", short: "L'unico ponte senza parapetti del centro storico e Strada Nova." },
+        { id: "s3_10", day: "dom3", time: "20:45–22:15", type: "osteria", venueId: "promessi-sposi" },
 
         // LUNEDÌ 4 (TUTTI I MONUMENTI SEPARATI)
         { id: "s4_0", day: "lun4", time: "08:15–08:45", type: "pasticceria", venueId: "tonolo" },
@@ -1231,7 +1231,7 @@
         { id: "s4_6", day: "lun4", time: "14:15–15:30", type: "cultura", title: "Basilica di Santa Maria Gloriosa dei Frari", addr: "Campo dei Frari, San Polo, Venezia", history: HISTORIES.frari },
         { id: "s4_7", day: "lun4", time: "15:40–17:00", type: "cultura", title: "Scuola Grande di San Rocco", addr: "Campo San Rocco 3052, San Polo, Venezia", short: "Nota orario: chiusura alle 17:30 (ultimo ingresso consigliato 16:45).", history: HISTORIES.san_rocco },
         { id: "s4_8", day: "lun4", time: "17:15–20:00", type: "passeggiata", title: "Ponte dell'Accademia & Punta della Dogana", addr: "Dorsoduro, Venezia", short: "Tramonto sul Canal Grande e passeggiata serale sulle Zattere." },
-        { id: "s4_9", day: "lun4", time: "20:15–21:45", type: "osteria", venueId: "vedova" },
+        { id: "s4_9", day: "lun4", time: "20:15–21:45", type: "osteria", venueId: "alberto" },
 
         // MARTEDÌ 5 (ISOLE CON TAPPE OPERATIVE)
         { id: "s5_0", day: "mar5", time: "08:00–08:30", type: "pasticceria", venueId: "dal-mas" },
@@ -1505,8 +1505,8 @@
             <div class="contact-row"><div class="contact-meta"><strong>B&amp;B P1779</strong><span>Cannaregio, Venezia (3–6 gen)</span></div><a class="contact-btn" href="tel:+39041716258">📞 Chiama</a></div>
             <div class="contact-row"><div class="contact-meta"><strong>Cantine Guizzette</strong><span>Degustazione 2 gen · 13:30</span></div><a class="contact-btn alt" href="https://www.google.com/maps/search/?api=1&amp;query=Cantine+Guizzette+Valdobbiadene" target="_blank" rel="noopener noreferrer">📍 Maps</a></div>
             <div class="contact-row"><div class="contact-meta"><strong>Agriturismo Famiglia Scottà</strong><span>Cena 2 gen · 20:15</span></div><a class="contact-btn" href="tel:+390423900138">📞 Chiama</a></div>
-            <div class="contact-row"><div class="contact-meta"><strong>Osteria Ai Promessi Sposi</strong><span>Cena 3 gen · 20:15</span></div><a class="contact-btn" href="tel:+390412412747">📞 Chiama</a></div>
-            <div class="contact-row"><div class="contact-meta"><strong>Osteria alla Vedova</strong><span>Cena 4 gen · 20:15</span></div><a class="contact-btn" href="tel:+390415285324">📞 Chiama</a></div>
+            <div class="contact-row"><div class="contact-meta"><strong>Osteria Ai Promessi Sposi</strong><span>Cena 3 gen · 20:45</span></div><a class="contact-btn" href="tel:+390412412747">📞 Chiama</a></div>
+            <div class="contact-row"><div class="contact-meta"><strong>Osteria Da Alberto</strong><span>Cena 4 gen · 20:15</span></div><a class="contact-btn" href="tel:+390415238153">📞 Chiama</a></div>
             <div class="contact-row"><div class="contact-meta"><strong>Trattoria al Gatto Nero</strong><span>Pranzo Burano 5 gen · 13:30</span></div><a class="contact-btn" href="tel:+39041730120">📞 Chiama</a></div>
             <div class="contact-row"><div class="contact-meta"><strong>Centro Maree Venezia</strong><span>Previsioni acqua alta (24h)</span></div><a class="contact-btn alt" href="tel:+390412411996">📞 Maree</a></div>
           </div>
